@@ -1,0 +1,4 @@
+Machine,Current RMS (mm/s),Health (%),Trend slope,Condition,RUL (months),Status
+A_CH-06_A,0.446,9.91,0.0,Good,,Stable
+A_Cooling_Pump_OAH_02,0.604,13.43,0.0,Good,,Stable
+A_Jockey_pump,1.078,23.96,0.0,Good,,Stable
